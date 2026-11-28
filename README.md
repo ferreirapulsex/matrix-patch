@@ -1,2 +1,5 @@
 # matrix-patch
-Lightweight Bash utilities and helpers (matrix-patch)
+
+Lightweight `Bash` utilities maintained by @ferreirapulsex.
+
+- Focus: Refactoring behind feature flags, one slice at a time.
